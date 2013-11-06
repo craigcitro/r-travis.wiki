@@ -10,13 +10,13 @@ Note that it's not currently possible to have *one* branch that runs tests on bo
 
 ## Build and test options
 
-Options used for building or testing your R package can be controlled by uncommenting one or both of the following; the values here are the defaults:
+Options used for building or testing your R package can be controlled by uncommenting one or both of the following; the values here are the defaults, which live in [`travis-tool.sh`](https://github.com/craigcitro/r-travis/blob/master/scripts/travis-tool.sh#L8):
 
      env:
        global:
          - CRAN: http://cran.rstudio.com
-         - R_BUILD_ARGS="--no-build-vignettes"
-         - R_CHECK_ARGS="--no-manual --as-cran"
+         - R_BUILD_ARGS="--no-build-vignettes --no-manual"
+         - R_CHECK_ARGS="--no-build-vignettes --no-manual --as-cran"
          - BOOTSTRAP_LATEX=""
 
 See the [travis docs](http://about.travis-ci.org/docs/user/build-configuration/#The-Build-Matrix) for more information.
