@@ -1,5 +1,13 @@
 # Configuration Options
 
+## OSX
+
+To build on OSX, change the first line of your `.travis.yml` to:
+
+    language: objective-c
+
+Note that it's not currently possible to have *one* branch that runs tests on both Linux and OSX.
+
 ## Build and test options
 
 Options used for building or testing your R package can be controlled by uncommenting one or both of the following; the values here are the defaults:
