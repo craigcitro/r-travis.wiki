@@ -14,6 +14,7 @@ Options used for building or testing your R package can be controlled by uncomme
 
      env:
        global:
+         - CRAN: http://cran.rstudio.com
          - R_BUILD_ARGS="--no-build-vignettes"
          - R_CHECK_ARGS="--no-manual --as-cran"
          - BOOTSTRAP_LATEX=""
