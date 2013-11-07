@@ -23,6 +23,14 @@ git push origin travis
 
 # Configuration Options
 
+## Installing R packages from github
+
+If you'd like to use the github version of any of your dependencies, one can simply add a line like
+
+    - ./travis-tool.sh install_github <package>
+
+to install it. This uses [devtools](https://github.com/hadley/devtools) under the hood; see [the docs](http://cran.r-project.org/web/packages/devtools/devtools.pdf) for more information.
+
 ## OSX
 
 To build on OSX in addition to Ubuntu, execute `scripts/create-osx.sh`.  The script will create a branch with suffix `-osx` that has the necessary changes made in `.travis.yml` to let the tests run on OS X instead of Ubuntu.  If such a branch exists, it will be updated.  As usual, to trigger the test you must `push` your changes to GitHub, for a new branch use the `--all` switch:
