@@ -2,7 +2,11 @@
 
 ## OSX
 
-To build on OSX in addition to Ubuntu, execute `scripts/create-osx.sh`.  The script will create a branch with suffix `-osx` that has the necessary changes made in `.travis.yml` to let the tests run on OS X instead of Ubuntu.  If such a branch exists, it will be updated.  Note that it's not currently possible to have *one* branch that runs tests on both Linux and OSX.
+To build on OSX in addition to Ubuntu, execute `scripts/create-osx.sh`.  The script will create a branch with suffix `-osx` that has the necessary changes made in `.travis.yml` to let the tests run on OS X instead of Ubuntu.  If such a branch exists, it will be updated.  As usual, to trigger the test you must `push` your changes to GitHub, for a new branch use the `--all` switch:
+
+    git push [--all]
+
+Note that it's not currently possible to have *one* branch that runs tests on both Linux and OSX.
 
 You can also create a link to this script in your private `bin` directory:
 
