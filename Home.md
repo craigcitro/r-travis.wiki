@@ -54,6 +54,6 @@ In many cases, dependencies are available in the standard Ubuntu package reposit
 
 ### OS X
 
-No neat solution available yet.
+No neat solution available yet.  Comment on #61 if your dependencies are packaged as a `.pkg` file.
 
 # Recipes
