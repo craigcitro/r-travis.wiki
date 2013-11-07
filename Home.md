@@ -17,6 +17,10 @@ git push origin travis
 
     - TODO: Add instructions for GUI/GitHub users
 
+- Tweak `.travis.yml` and/or your package until you are satisfied with results and run times of the tests
+
+- Merge the `travis` branch into your main branch (usually `master`)
+
 # Configuration Options
 
 ## OSX
