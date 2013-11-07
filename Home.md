@@ -2,11 +2,13 @@
 
 ## OSX
 
-To build on OSX, change the first line of your `.travis.yml` to:
+To build on OSX in addition to Ubuntu, execute `scripts/create-osx.sh`.  The script will create a branch with suffix `-osx` that has the necessary changes made in `.travis.yml` to let the tests run on OS X instead of Ubuntu.  If such a branch exists, it will be updated.  Note that it's not currently possible to have *one* branch that runs tests on both Linux and OSX.
 
-    language: objective-c
+You can also create a link to this script in your private `bin` directory:
 
-Note that it's not currently possible to have *one* branch that runs tests on both Linux and OSX.
+    ln -s /path-to-r-travis/scripts/create-osx.sh ~/bin/
+
+If you want to test exclusively on OS X (not recommended), simply change `language` to `objective-c` in your `.travis.yml` file.
 
 ## Build and test options
 
