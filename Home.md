@@ -1,7 +1,9 @@
 # Getting started
 
 - Visit https://travis-ci.org/profile and flip the switch for the project you want to test
-- Two options
+    - Sign up if necessary
+
+- Two options:
     - Paste the following into a terminal that has the current directory set to the root of the GitHub repository of your R package:
 ```bash
 git checkout -b travis &&
