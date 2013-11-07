@@ -11,7 +11,7 @@ git add .travis.yml .Rbuildignore &&
 git commit -m "enable continuous integration via craigcitro/r-travis" &&
 git push origin travis
 ```
-(This assumes that you have set up and are allowed to push to the remote `origin`. If you have trouble following this, you are probably ok.)
+(This assumes that you have set up and are allowed to push to the remote `origin`.  This is the default setting.)
 
     - TODO: Add instructions for GUI/GitHub users
 
