@@ -1,3 +1,20 @@
+# Getting started
+
+- Visit https://travis-ci.org/profile and flip the switch for the project you want to test
+- Two options
+    - Paste the following into a terminal that has the current directory set to the root of the GitHub repository of your R package:
+```bash
+git checkout -b travis &&
+wget https://github.com/craigcitro/r-travis/raw/master/sample.travis.yml -O .travis.yml &&
+echo '^\.travis\.yml$' >> .Rbuildignore &&
+git add .travis.yml .Rbuildignore &&
+git commit -m "enable continuous integration via craigcitro/r-travis" &&
+git push origin travis
+```
+(This assumes that you have set up and are allowed to push to the remote `origin`. If you have trouble following this, you are probably ok.)
+
+    - <TODO: Add instructions for GUI/GitHub users>
+
 # Configuration Options
 
 ## OSX
