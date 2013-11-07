@@ -44,5 +44,16 @@ To restrict the branches to test, see the [travis docs](http://about.travis-ci.o
 
 Note that in general it is advisable to test (almost) all branches in order to automatically test pending pull requests.
 
+## Install non-R dependencies
+
+Some R packages, such as `rgdal`, require libraries that are not present on the system by default. These requirements are listed in the `SystemRequirements` section of the package's `DESCRIPTION`. To use such packages for Travis, these requirements must be installed in advance.
+
+### Ubuntu
+
+In many cases, dependencies are available in the standard Ubuntu package repository and can be installed through `./travis-tool.sh aptget_install`. This command internally calls `apt-get install`. Figuring out the name of the corresponding Ubuntu package from a `SystemRequirements` entry in `DESCRIPTION` is mostly manual work. If an Ubuntu installation is available, the tool `apt-file` helps determining which packages provide a certain file; missing files are reported when an R package fails to install due to a missing dependency.
+
+### OS X
+
+No neat solution available yet.
 
 # Recipes
