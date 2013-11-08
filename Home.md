@@ -87,4 +87,4 @@ In many cases, dependencies are available in the standard Ubuntu package reposit
 
 No neat solution available yet.  Comment on [#61](https://github.com/craigcitro/r-travis/issues/61) if your dependencies are packaged as a `.pkg` file.
 
-# [Recipes](wiki/Recipes.md)
+# [Recipes](wiki/Recipes)
