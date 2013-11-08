@@ -12,3 +12,6 @@ install:
 install:
   - ./travis-tool.sh aptget_install unixodbc-dev
 ```
+## Multiple packages in a single repository
+
+ * See https://github.com/csgillespie/travis-examples/tree/multiple-packages
