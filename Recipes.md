@@ -13,11 +13,19 @@ install:
   - ./travis-tool.sh aptget_install unixodbc-dev
 ```
 
+Or alternatively
+
+```yml
+install:
+  - ./travis-tool.sh aptget_install r-cran-rodbc
+```
+
+
 ## `XML`
 
 ```yml
 install:
-  - ./travis-tool.sh aptget install r-cran-xml 
+  - ./travis-tool.sh aptget_install r-cran-xml 
 ```
 See https://github.com/csgillespie/travis-examples/tree/travis-xml
 
