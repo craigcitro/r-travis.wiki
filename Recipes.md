@@ -40,9 +40,9 @@ Start a virtual framebuffer:
 ```
 env:
   global:
-    DISPLAY=:99.0
+    - DISPLAY=:99.0
 install:
-  sh -e /etc/init.d/xvfb start
+  - sh -e /etc/init.d/xvfb start
 ```
 
 ## Upload files to your Dropbox account
