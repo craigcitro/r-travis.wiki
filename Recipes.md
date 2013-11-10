@@ -33,6 +33,18 @@ See https://github.com/csgillespie/travis-examples/tree/travis-xml
 
  * See https://github.com/csgillespie/travis-examples/tree/multiple-packages
 
+## Tests that require a working X server
+
+Start a virtual framebuffer:
+
+```
+env:
+  global:
+    DISPLAY=:99.0
+install:
+  sh -e /etc/init.d/xvfb start
+```
+
 ## Upload files to your Dropbox account
 
 First you need the `dropbox.sh` script. Add these lines in your `before_install`
