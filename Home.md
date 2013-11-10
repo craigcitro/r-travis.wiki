@@ -83,6 +83,9 @@ Some R packages, such as `rgdal`, require libraries that are not present on the 
 
 In many cases, dependencies are available in the standard Ubuntu package repository and can be installed through `./travis-tool.sh aptget_install`. This command internally calls `apt-get install`. Figuring out the name of the corresponding Ubuntu package from a `SystemRequirements` entry in `DESCRIPTION` is mostly manual work. If an Ubuntu installation is available, the tool `apt-file` helps determining which packages provide a certain file; missing files are reported when an R package fails to install due to a missing dependency.
 
+Similarly, a number of dependencies on other R packages can be satisfied by installing the corresponding 
+binary package `r-cran-*` from Ubuntu which may be faster than installing directly from CRAN. 
+
 ### OS X
 
 No neat solution available yet.  Comment on [#61](https://github.com/craigcitro/r-travis/issues/61) if your dependencies are packaged as a `.pkg` file.
