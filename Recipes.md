@@ -13,7 +13,7 @@ install:
   - ./travis-tool.sh aptget_install unixodbc-dev
 ```
 
-Or alternatively
+Or alternatively, just install the binary Ubuntu package
 
 ```yml
 install:
