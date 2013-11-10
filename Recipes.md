@@ -30,7 +30,7 @@ See https://github.com/csgillespie/travis-examples/tree/travis-xml
 First you need the `dropbox.sh` script. Add these lines in your `before_install`
 
 ```yml
-- curl -OL http://raw.github.com/craigcitro/r-travis/master/scripts/dropbox.sh
+- curl -OL http://raw.github.com/romainfrancois/r-travis/master/scripts/dropbox.sh
 - chmod 755 ./dropbox.sh
 ```
 
