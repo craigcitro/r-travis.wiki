@@ -3,6 +3,7 @@
  * [Minimal example](https://github.com/csgillespie/travis-examples/tree/travis-basic)
  * [Multiple packages](https://github.com/csgillespie/travis-examples/tree/multiple-packages) in a single repository
  * [XML dependencies](https://github.com/csgillespie/travis-examples/tree/travis-xml)
+ * [RODBC dependencies](https://github.com/csgillespie/travis-examples/tree/travis-RODBC)
  * [Compiling](https://github.com/csgillespie/travis-examples/tree/travis-knitr) (only) knitr documents
 
 
@@ -14,21 +15,6 @@ language: java
 install:
   - sudo R CMD javareconf
 ```
-
-### `RODBC`
-
-```yml
-install:
-  - ./travis-tool.sh aptget_install unixodbc-dev
-```
-
-Or alternatively, just install the binary Ubuntu package
-
-```yml
-install:
-  - ./travis-tool.sh aptget_install r-cran-rodbc
-```
-
 
 ### Tests that require a working X server
 
