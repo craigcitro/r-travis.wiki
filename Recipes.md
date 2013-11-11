@@ -1,4 +1,13 @@
-## `rJava`
+### Worked examples
+
+ * [Minimal example](https://github.com/csgillespie/travis-examples/tree/travis-basic)
+ * [Multiple packages](https://github.com/csgillespie/travis-examples/tree/multiple-packages) in a single repository
+ * [XML dependencies](https://github.com/csgillespie/travis-examples/tree/travis-xml)
+ * [Compiling](https://github.com/csgillespie/travis-examples/tree/travis-knitr) (only) knitr documents
+
+
+
+### `rJava`
 
 ```yml
 language: java
@@ -6,7 +15,7 @@ install:
   - sudo R CMD javareconf
 ```
 
-## `RODBC`
+### `RODBC`
 
 ```yml
 install:
@@ -21,19 +30,7 @@ install:
 ```
 
 
-## `XML`
-
-```yml
-install:
-  - ./travis-tool.sh aptget_install r-cran-xml 
-```
-See https://github.com/csgillespie/travis-examples/tree/travis-xml
-
-## Multiple packages in a single repository
-
- * See https://github.com/csgillespie/travis-examples/tree/multiple-packages
-
-## Tests that require a working X server
+### Tests that require a working X server
 
 Start a virtual framebuffer:
 
@@ -45,7 +42,7 @@ install:
   - sh -e /etc/init.d/xvfb start
 ```
 
-## Upload files to your Dropbox account
+### Upload files to your Dropbox account
 
 First you need the `dropbox.sh` script. Add these lines in your `before_install`
 
