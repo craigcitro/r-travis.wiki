@@ -1,6 +1,7 @@
 ### Worked examples
 
  * [Minimal example](https://github.com/csgillespie/travis-examples/tree/travis-basic)
+ * Package that contains a [vignette](https://github.com/csgillespie/travis-examples/tree/travis-vignette)
  * [Multiple packages](https://github.com/csgillespie/travis-examples/tree/multiple-packages) in a single repository
  * [XML dependency](https://github.com/csgillespie/travis-examples/tree/travis-xml)
  * [rJava dependency](https://github.com/csgillespie/travis-examples/tree/travis-rjava)
