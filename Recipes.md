@@ -20,6 +20,8 @@ install:
   - sh -e /etc/init.d/xvfb start
 ```
 
+Alternatively, install the `xvfb-run` package and prefix the call with `xvfb-run` as shown in [this StackOverflow questions](http://stackoverflow.com/questions/1710853/how-to-run-r-on-a-server-without-x11-and-avoid-broken-dependencies/)
+
 ### Upload files to your Dropbox account
 
 First you need the `dropbox.sh` script. Add these lines in your `before_install`
