@@ -1,13 +1,15 @@
 ### Worked examples
 
- * [Minimal example](https://github.com/csgillespie/travis-examples/tree/travis-basic)
+ * [Basic set-up](https://github.com/csgillespie/travis-examples/tree/travis-basic)
+ * Package not in the [root directory](https://github.com/csgillespie/travis-examples/tree/travis-basic-directory)
  * Package that contains a [vignette](https://github.com/csgillespie/travis-examples/tree/travis-vignette)
  * [Multiple packages](https://github.com/csgillespie/travis-examples/tree/multiple-packages) in a single repository
  * [XML dependency](https://github.com/csgillespie/travis-examples/tree/travis-xml)
  * [rJava dependency](https://github.com/csgillespie/travis-examples/tree/travis-rjava)
  * [RODBC dependency](https://github.com/csgillespie/travis-examples/tree/travis-RODBC)
- * [Compiling](https://github.com/csgillespie/travis-examples/tree/travis-knitr) (only) knitr documents
+ * [Compiling](https://github.com/csgillespie/travis-examples/tree/travis-knitr) (only) knitr documents, i.e. you are not building a package.
 
+ 
 
 ### Tests that require a working X server
 
