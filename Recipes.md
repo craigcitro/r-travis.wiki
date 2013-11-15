@@ -1,4 +1,6 @@
-### Worked examples
+### Worked examples 
+
+The following examples are found in the [travis-examples](https://raw.github.com/csgillespie/travis-examples/) repository.
 
  * [Basic set-up](https://github.com/csgillespie/travis-examples/tree/travis-basic)
  * Package not in the [root directory](https://github.com/csgillespie/travis-examples/tree/travis-basic-directory)
@@ -7,6 +9,7 @@
  * [XML dependency](https://github.com/csgillespie/travis-examples/tree/travis-xml)
  * [rJava dependency](https://github.com/csgillespie/travis-examples/tree/travis-rjava)
  * [RODBC dependency](https://github.com/csgillespie/travis-examples/tree/travis-RODBC)
+ * [Bioconductor example](https://github.com/csgillespie/travis-examples/tree/travis-bioconductor)
  * [Compiling](https://github.com/csgillespie/travis-examples/tree/travis-knitr) (only) knitr documents, i.e. you are not building a package.
 
  
