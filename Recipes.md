@@ -10,24 +10,9 @@ The following examples are found in the [travis-examples](https://raw.github.com
  * [rJava dependency](https://github.com/csgillespie/travis-examples/tree/travis-rjava)
  * [RODBC dependency](https://github.com/csgillespie/travis-examples/tree/travis-RODBC)
  * [Bioconductor example](https://github.com/csgillespie/travis-examples/tree/travis-bioconductor)
+ * Working [x-server](https://github.com/csgillespie/travis-examples/tree/travis-x-server)
  * [Compiling](https://github.com/csgillespie/travis-examples/tree/travis-knitr) (only) knitr documents, i.e. you are not building a package.
-
  
-
-### Tests that require a working X server
-
-Start a virtual framebuffer:
-
-```
-env:
-  global:
-    - DISPLAY=:99.0
-install:
-  - sh -e /etc/init.d/xvfb start
-```
-
-Alternatively, install the `xvfb-run` package and prefix the call with `xvfb-run` as shown in [this StackOverflow questions](http://stackoverflow.com/questions/1710853/how-to-run-r-on-a-server-without-x11-and-avoid-broken-dependencies/)
-
 ### Upload files to your Dropbox account
 
 First you need the `dropbox.sh` script. Add these lines in your `before_install`
