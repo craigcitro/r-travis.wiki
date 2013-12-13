@@ -34,7 +34,8 @@ to install it. This uses [devtools](https://github.com/hadley/devtools) under th
 
     user/repo[/subdir][@rev|#pull]
 
-where `subdir` is required if the package is not in the root of the repository, and `rev` and `pull` can be used to indicate a specific Git revision (branch, tag, SHA1, ...) or a GitHub pull request, respectively. See also [the docs](http://cran.r-project.org/web/packages/devtools/devtools.pdf) for more information.
+where `subdir` is required if the package is not in the root of the repository, and `rev` and `pull` can be used to indicate a specific Git revision (branch, tag, SHA1, ...) or a GitHub pull request, respectively.
+(Currently, the latest `devtools` from GitHub is required to specify `subdir`, `rev`, or `pull`; use an additional `install_github` command for this.) See also [the docs](http://cran.r-project.org/web/packages/devtools/devtools.pdf) for more information.
 
 ## OSX
 
