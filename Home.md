@@ -30,7 +30,11 @@ If you'd like to use the github version of any of your dependencies, one can sim
 
     - ./travis-tool.sh install_github <package>
 
-to install it. This uses [devtools](https://github.com/hadley/devtools) under the hood; see [the docs](http://cran.r-project.org/web/packages/devtools/devtools.pdf) for more information.
+to install it. This uses [devtools](https://github.com/hadley/devtools) under the hood. The format for `package` is:
+
+    user/repo[/subdir][@rev|#pull]
+
+where `subdir` is required if the package is not in the root of the repository, and `rev` and `pull` can be used to indicate a specific Git revision (branch, tag, SHA1, ...) or a GitHub pull request, respectively. See also [the docs](http://cran.r-project.org/web/packages/devtools/devtools.pdf) for more information.
 
 ## OSX
 
