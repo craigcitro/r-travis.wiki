@@ -30,7 +30,11 @@ If you'd like to use the github version of any of your dependencies, one can sim
 
     - ./travis-tool.sh install_github <package>
 
-to install it. This uses [devtools](https://github.com/hadley/devtools) under the hood. The format for `<package>` is:
+to install it, so for example
+
+    - ./travis-tool.sh install_github testthat
+
+This uses [devtools](https://github.com/hadley/devtools) under the hood. The format for `<package>` is:
 
     user/repo[/subdir][@rev|#pull]
 
