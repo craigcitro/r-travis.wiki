@@ -101,3 +101,9 @@ binary package `r-cran-*` from Ubuntu which may be faster than installing direct
 No neat solution available yet.  Comment on [#61](https://github.com/craigcitro/r-travis/issues/61) if your dependencies are packaged as a `.pkg` file.
 
 # [Recipes](wiki/Recipes)
+
+# FAQ
+
+* I'm getting complaints about old versions of R packages being installed. 
+
+  This means that some packages were installed before we updated the apt repos to point to something recent; make sure that the call to `travis-tool.sh bootstrap` comes before you install any apt packages.
