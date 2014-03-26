@@ -96,6 +96,8 @@ In many cases, dependencies are available in the standard Ubuntu package reposit
 Similarly, a number of dependencies on other R packages can be satisfied by installing the corresponding 
 binary package `r-cran-*` from Ubuntu which may be faster than installing directly from CRAN. 
 
+In case locally-built package are available over http, the `./travis-tool.sh install_dpkgcurl` command can be used as well. And example is provided by the [travis script for RQuantLib](https://github.com/eddelbuettel/rquantlib/blob/master/.travis.yml) which install the QuantLib library and headers, as well as Rcpp, from locally-provided backports to the Ubuntu LTS release used by Travis.
+
 ### OS X
 
 No neat solution available yet.  Comment on [#61](https://github.com/craigcitro/r-travis/issues/61) if your dependencies are packaged as a `.pkg` file.
