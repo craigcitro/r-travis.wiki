@@ -109,3 +109,11 @@ No neat solution available yet.  Comment on [#61](https://github.com/craigcitro/
 * I'm getting complaints about old versions of R packages being installed. 
 
   This means that some packages were installed before we updated the apt repos to point to something recent; make sure that the call to `travis-tool.sh bootstrap` comes before you install any apt packages.
+
+* I'm seeing `TeX`-related failures in files that work perfectly well on my local machine.
+
+  The travis images use an older ubuntu distribution, which has some really old default packages. Try adding 
+  
+      - sudo add-apt-repository -y ppa:texlive-backports/ppa
+
+  **before** the `bootstrap` call in your `.travis.yml`, and see if this fixes the problem. If this is your issue, please comment on [#113](https://github.com/craigcitro/r-travis/issues/113) -- we may just make this the default going forward.
