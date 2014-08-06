@@ -70,10 +70,12 @@ See the [travis docs](http://about.travis-ci.org/docs/user/build-configuration/#
 
 ## Logs
 
-To only dump logs on failure by using `after_failure` instead of `after_script`.
+It's easy to dump the complete build logs after `R CMD check` completes:
 
     after_script:
       - ./travis-tool.sh dump_logs
+
+To only dump logs on failure, use `after_failure` instead of `after_script`.
 
 ## Selective testing of branches
 
