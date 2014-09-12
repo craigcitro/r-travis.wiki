@@ -45,14 +45,17 @@ where `subdir` is required if the package is not in the root of the repository, 
 
 If you are developing a package for Bioconductor, you can install packages your work depends on from the Bioconductor repositories.
 
-    - ./travis-tool.sh install_bioc GenomicRanges # Installs package GenomicRanges.
-    - ./travis-tool.sh install_bioc_deps # Installs all packages in the DESCRIPTION file.
+    # Installs package GenomicRanges.
+    - ./travis-tool.sh install_bioc GenomicRanges
+    # Installs all packages in the DESCRIPTION file.
+    - ./travis-tool.sh install_bioc_deps
 
 Because of Bioconductor's biannual release cycle, Bioconductor maintains two repositories -- release and devel. Developers are [advised](http://master.bioconductor.org/developers/package-guidelines/#version) to always use the devel repository, and so by default, the above functions will use the devel repository. If for some reason you want to use the release repository, set the environment variable `BIOC_USE_DEVEL` to `"FALSE"`. Example:
 
+    # GenomicRanges and other deps installed from the release repo.
     - export BIOC_USE_DEVEL="FALSE"
-    - ./travis-tool.sh install_bioc GenomicRanges # Installed from the release repo.
-    - ./travis-tool.sh install_bioc_deps # Installed from the release repo.
+    - ./travis-tool.sh install_bioc GenomicRanges
+    - ./travis-tool.sh install_bioc_deps
 
 ## OSX
 
