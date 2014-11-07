@@ -157,7 +157,7 @@ No neat solution available yet.  Comment on [#61](https://github.com/craigcitro/
 
   Longer answer: Early versions of `devtools` would default to looking for repos owned by Hadley, so that `install_github('testthat')` would end up running `install_github('hadley/testthat')`. While convenient for many, this led to some confusing issues, and has been removed -- now you either need to specify both, or provide an option for which username to use as the default. In the case of `r-travis`, just using the full `username/reponame` syntax is far and away the easiest choice.
 
-* My build times out. This can happend when _e.g._ the line `* checking whether package ‘RFoo’ can be installed ...` does not produce output, and involves _a lot_ of complex code.  Some template-heavy C++ packages were then stopped after ten minutes with the message `No output has been received in the last 10 minutes, this potentially indicates a stalled build or something wrong with the build itself.`. 
+* My build times out. This can happen when _e.g._ the line `* checking whether package ‘RFoo’ can be installed ...` does not produce any output, yet involves _a lot_ of complex code.  Some template-heavy C++ packages have been stopped after ten minutes with the message `No output has been received in the last 10 minutes, this potentially indicates a stalled build or something wrong with the build itself.`. 
    
   One possible solution for this is [suggested by the Travis docs](http://docs.travis-ci.com/user/build-timeouts/) and involves prefixing the command with the Travis function `travis_wait`.  The full line in the `.travis.yml` file then becomes `- travis_wait ./travis-tool.sh run_tests` (under the `script:` tag).
 
