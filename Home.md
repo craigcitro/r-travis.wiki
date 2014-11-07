@@ -150,3 +150,9 @@ No neat solution available yet.  Comment on [#61](https://github.com/craigcitro/
       - sudo add-apt-repository -y ppa:texlive-backports/ppa
 
   **before** the `bootstrap` call in your `.travis.yml`, and see if this fixes the problem. If this is your issue, please comment on [#113](https://github.com/craigcitro/r-travis/issues/113) -- we may just make this the default going forward.
+
+* I'm seeing an error like `Error in username %||% getOption("github.user") %||% stop("Unknown username.") : Unknown username.` when using `install_github`.
+
+  Short answer: switch to using `username/reponame` instead of just `reponame`.
+
+  Longer answer: Early versions of `devtools` would default to looking for repos owned by Hadley, so that `install_github('testthat')` would end up running `install_github('hadley/testthat')`. While convenient for many, this led to some confusing issues, and has been removed -- now you either need to specify both, or provide an option for which username to use as the default. In the case of `r-travis`, just using the full `username/reponame` syntax is far and away the easiest choice.
