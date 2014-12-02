@@ -135,7 +135,9 @@ In case locally-built package are available over http, the `./travis-tool.sh ins
 
 No neat solution available yet.  Comment on [#61](https://github.com/craigcitro/r-travis/issues/61) if your dependencies are packaged as a `.pkg` file.
 
-# [Recipes](wiki/Recipes)
+# Recipes
+
+Worked examples that higlight features of Travis-CI and r-travis can be found on the [Recipes](wiki/Recipes) page.
 
 # FAQ
 
