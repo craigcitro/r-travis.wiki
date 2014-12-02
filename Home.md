@@ -1,3 +1,10 @@
+## Contents
+- [Getting started](https://github.com/craigcitro/r-travis/wiki#getting-started)
+- [Configuration Options](https://github.com/craigcitro/r-travis/wiki#configuration-options)
+- [Recipes](https://github.com/craigcitro/r-travis/wiki#recipes)
+- [FAQ](https://github.com/craigcitro/r-travis/wiki#faq)
+
+***
 # Getting started
 
 - Visit https://travis-ci.org/profile and flip the switch for the project you want to test
