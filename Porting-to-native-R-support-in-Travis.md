@@ -38,7 +38,7 @@ Here's a quick conversion guide for the commonly used install commands:
 | `r_binary_install` | `r_binary_packages` |
 | `r_install` | `r_packages` |
 | `bioc_install` | `bioc_packages` |
-| `install_github` | `github_packages` |
+| `install_github` | `r_github_packages` |
 
 Note that the order listed here is the order these lists are processed on Travis -- so each list can depend on packages in the list before it already being installed. `apt` and `brew` packages are ignored if they aren't applicable on the OS where Travis is building.
 
