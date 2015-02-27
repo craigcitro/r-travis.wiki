@@ -43,3 +43,7 @@ Here's a quick conversion guide for the commonly used install commands:
 Note that the order listed here is the order these lists are processed on Travis -- so each list can depend on packages in the list before it already being installed. `apt` and `brew` packages are ignored if they aren't applicable on the OS where Travis is building.
 
 With native support, we also simplify things by always installing `LaTeX` and `pandoc`, and building vignettes as part of the package check. This makes configuration easier, and these dependencies will (hopefully) be pushed into a base image soon.
+
+## Environment variables
+
+* `WARNINGS_ARE_ERRORS=1` -> `warnings_are_errors: true`
