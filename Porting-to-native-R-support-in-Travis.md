@@ -7,6 +7,8 @@ The [official documentation on R support in Travis](http://docs.travis-ci.com/us
 If you've been using the sample config, your new `.travis.yml` is pretty simple:
 
     language: r
+    sudo: required
+
 
 You can add extra options (email notification, etc), but the defaults will work for you if you don't need any additional packages installed beyond your package dependencies.
 
