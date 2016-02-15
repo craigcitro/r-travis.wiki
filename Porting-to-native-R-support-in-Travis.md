@@ -7,10 +7,11 @@ The [official documentation on R support in Travis](http://docs.travis-ci.com/us
 If you've been using the sample config, your new `.travis.yml` is pretty simple:
 
     language: r
-    sudo: required
+    sudo: false
+    cache: packages
 
 
-You can add extra options (email notification, etc), but the defaults will work for you if you don't need any additional packages installed beyond your package dependencies.
+You can add extra options (email notification, etc), but the defaults will work for you if you don't need any additional packages installed beyond your package dependencies. This caches your project's package dependencies, so repeated builds will be much quicker than without caching.
 
 ## More complex configuration
 
@@ -44,8 +45,9 @@ Here's a quick conversion guide for the commonly used install commands:
 
 Note that the order listed here is the order these lists are processed on Travis -- so each list can depend on packages in the list before it already being installed. `apt` and `brew` packages are ignored if they aren't applicable on the OS where Travis is building.
 
-With native support, we also simplify things by always installing `LaTeX` and `pandoc`, and building vignettes as part of the package check. This makes configuration easier, and these dependencies will (hopefully) be pushed into a base image soon.
+With native support, we also simplify things by always installing `LaTeX` and `pandoc`, and building vignettes as part of the package check.
 
 ## Environment variables
 
 * `WARNINGS_ARE_ERRORS=1` -> `warnings_are_errors: true`
+* `CRAN="http://cran.rstudio.com"` -> `cran: http://cran.rstudio.com`
