@@ -99,7 +99,7 @@ Options used for building or testing your R package can be controlled by uncomme
 
      env:
        global:
-         - CRAN: http://cran.rstudio.com
+         - CRAN="http://cran.rstudio.com"
          - R_BUILD_ARGS="--no-build-vignettes --no-manual"
          - R_CHECK_ARGS="--no-build-vignettes --no-manual --as-cran"
          - BOOTSTRAP_LATEX=""
